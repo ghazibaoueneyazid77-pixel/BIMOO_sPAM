@@ -1,0 +1,11 @@
+Flask[async]
+requests
+aiohttp
+googleapis-common-protos
+pycryptodome
+protobuf
+Werkzeug
+httpx
+Flask==2.3.3
+httpx==0.25.1
+pycryptodome==3.20.1
